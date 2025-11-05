@@ -1,0 +1,180 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  width: 70%;
+  margin-left: 220px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px auto;
+}
+.header p {
+  font-size: large;
+  margin-left: 50px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 20px;
+}
+
+.navbar li {
+  list-style: none;
+  padding: 0 10px;
+  position: relative;
+  text-decoration: none;
+}
+.navbar li a {
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  color: black;
+  cursor: pointer;
+
+  width: 140px;
+}
+.f-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 80px;
+}
+
+.f-navbar li {
+  list-style: none;
+  padding: 0 20px;
+  position: relative;
+  text-decoration: none;
+}
+.f-navbar li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  color: black;
+  cursor: pointer;
+  font-size: large;
+  width: 140px;
+}
+
+.underline-input {
+  border: none;
+  outline: none;
+  border-bottom: 1px solid grey;
+  padding: 5px 0;
+  background: transparent;
+  font-size: 16px;
+  width: 150px;
+}
+
+.underline-input::placeholder {
+  color: #777;
+}
+
+.underline-input:focus {
+  border-bottom: 2px solid #007bff;
+}
+
+.flex {
+  display: flex;
+  margin: 20px 0px;
+}
+.newarrivals {
+  background-color: rgb(29, 29, 86);
+  width: 900px;
+  background-image: url("./images/Mask\ group.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 500px;
+}
+.discounts {
+  color: white;
+  background-color: rgb(15, 15, 46);
+  width: 50%;
+  height: 30vh;
+  margin: 60px;
+  padding: 30px;
+}
+.sarrive {
+  width: 300px;
+}
+.sarrive span {
+  color: rgb(244, 166, 138);
+}
+.discounts p {
+  margin-top: 20px;
+}
+.place {
+  border: 1px solid white;
+  width: 180px;
+  margin-top: 40px;
+}
+.place p {
+  margin: 8px;
+}
+.lady {
+  background-color: rgb(244, 166, 138);
+  width: 600px;
+  position: relative;
+}
+.box {
+  position: absolute;
+}
+.circle {
+  border-radius: 50%;
+  background-color: white;
+  z-index: 1;
+}
+.box1 {
+  z-index: 2;
+  margin-left: 70px;
+  margin-top: 20px;
+}
+.container {
+  display: flex;
+  justify-content: center;
+}
+.exclusive-shoes {
+  background-image: url("./images/Rectangle\ 47.png");
+  height: 400px;
+  width: 400px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.exclusive-styles {
+  background-image: url("./images/Rectangle\ 51.png");
+  height: 400px;
+  width: 600px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.exclusive-shoes h1 {
+  margin: 120px;
+  color: white;
+  font-size: 50px;
+}
+.exclusive-styles h1 {
+  margin: 120px;
+  color: white;
+  font-size: 50px;
+}
+.arrival {
+  background-image: url("./images/Rectangle\ 56.png");
+  height: 300px;
+  width: 500px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.items {
+  background-image: url("./images/Rectangle\ 57.png");
+  height: 300px;
+  width: 500px;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
